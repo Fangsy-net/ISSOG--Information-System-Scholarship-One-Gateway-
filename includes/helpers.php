@@ -1,10 +1,6 @@
 <?php
 
 if (session_status() === PHP_SESSION_NONE) {
-    if (headers_sent($file, $line)) {
-        error_log("OUTPUT SENT BEFORE SESSION: {$file}:{$line}");
-    }
-
     session_start();
 }
 
